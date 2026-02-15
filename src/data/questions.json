@@ -1,0 +1,142 @@
+[
+  {
+    "id": "xg-1",
+    "dimension": "XG",
+    "statement": "多少リスクが高くても、大きなリターンが期待できる物件に魅力を感じる",
+    "agreeEnd": "X",
+    "disagreeEnd": "G"
+  },
+  {
+    "id": "xg-2",
+    "dimension": "XG",
+    "statement": "レバレッジ（借入）を活用して、投資規模を積極的に拡大したい",
+    "agreeEnd": "X",
+    "disagreeEnd": "G"
+  },
+  {
+    "id": "xg-3",
+    "dimension": "XG",
+    "statement": "資産を「守る」ことよりも「増やす」ことに意識が向きやすい",
+    "agreeEnd": "X",
+    "disagreeEnd": "G"
+  },
+  {
+    "id": "xg-4",
+    "dimension": "XG",
+    "statement": "「今が買い時」と思ったら、多少の不安があっても行動に移したい",
+    "agreeEnd": "X",
+    "disagreeEnd": "G"
+  },
+  {
+    "id": "xg-5",
+    "dimension": "XG",
+    "statement": "キャッシュフローが安定しているなら、利回りが低くても構わない",
+    "agreeEnd": "G",
+    "disagreeEnd": "X"
+  },
+  {
+    "id": "dv-1",
+    "dimension": "DV",
+    "statement": "投資判断では、利回りやキャッシュフローなどの数字を最も重視する",
+    "agreeEnd": "D",
+    "disagreeEnd": "V"
+  },
+  {
+    "id": "dv-2",
+    "dimension": "DV",
+    "statement": "物件選びでは、将来の街の姿より現在の実績データを優先する",
+    "agreeEnd": "D",
+    "disagreeEnd": "V"
+  },
+  {
+    "id": "dv-3",
+    "dimension": "DV",
+    "statement": "賃料設定は周辺相場と過去データに基づいて決めるべきだ",
+    "agreeEnd": "D",
+    "disagreeEnd": "V"
+  },
+  {
+    "id": "dv-4",
+    "dimension": "DV",
+    "statement": "リノベーションは投資対効果（ROI）で判断し、住む人の体験は二の次だ",
+    "agreeEnd": "D",
+    "disagreeEnd": "V"
+  },
+  {
+    "id": "dv-5",
+    "dimension": "DV",
+    "statement": "まだ数字に現れていなくても、街のポテンシャルを感じたら投資したい",
+    "agreeEnd": "V",
+    "disagreeEnd": "D"
+  },
+  {
+    "id": "cs-1",
+    "dimension": "CS",
+    "statement": "投資の意思決定は、専門家やメンターに相談しながら進めたい",
+    "agreeEnd": "C",
+    "disagreeEnd": "S"
+  },
+  {
+    "id": "cs-2",
+    "dimension": "CS",
+    "statement": "管理会社とは密にコミュニケーションを取り、パートナーとして関わりたい",
+    "agreeEnd": "C",
+    "disagreeEnd": "S"
+  },
+  {
+    "id": "cs-3",
+    "dimension": "CS",
+    "statement": "投資仲間やコミュニティでの情報交換が自分の判断の質を高めると思う",
+    "agreeEnd": "C",
+    "disagreeEnd": "S"
+  },
+  {
+    "id": "cs-4",
+    "dimension": "CS",
+    "statement": "一人で黙々と調べて判断するほうが、自分には合っている",
+    "agreeEnd": "S",
+    "disagreeEnd": "C"
+  },
+  {
+    "id": "cs-5",
+    "dimension": "CS",
+    "statement": "セミナーや勉強会に積極的に参加して人脈を広げたい",
+    "agreeEnd": "C",
+    "disagreeEnd": "S"
+  },
+  {
+    "id": "pf-1",
+    "dimension": "PF",
+    "statement": "投資を始める前に、5年・10年の具体的な数値計画を立てたい",
+    "agreeEnd": "P",
+    "disagreeEnd": "F"
+  },
+  {
+    "id": "pf-2",
+    "dimension": "PF",
+    "statement": "物件の購入時点で、売却の時期と条件を明確にしておきたい",
+    "agreeEnd": "P",
+    "disagreeEnd": "F"
+  },
+  {
+    "id": "pf-3",
+    "dimension": "PF",
+    "statement": "賃料改定はあらかじめルールを決めて、定期的に実施すべきだ",
+    "agreeEnd": "P",
+    "disagreeEnd": "F"
+  },
+  {
+    "id": "pf-4",
+    "dimension": "PF",
+    "statement": "良い物件に出会ったら、既存の計画を変更してでも取り込みたい",
+    "agreeEnd": "F",
+    "disagreeEnd": "P"
+  },
+  {
+    "id": "pf-5",
+    "dimension": "PF",
+    "statement": "「計画通りに進んでいる」という実感が、投資のモチベーションになる",
+    "agreeEnd": "P",
+    "disagreeEnd": "F"
+  }
+]
